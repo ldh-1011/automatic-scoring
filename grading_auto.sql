@@ -1,0 +1,1 @@
+create database grading_auto

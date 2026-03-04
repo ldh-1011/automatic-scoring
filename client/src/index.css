@@ -1,0 +1,33 @@
+.ant-tooltip-inner {
+  background-color: #224d66 !important; /* Xanh navy hiện đại */
+  color: #ffffff !important;
+  border: 1px solid #16394d !important; /* Viền xanh đậm */
+}
+
+.dark .ant-tooltip-inner {
+  background-color: #16394d !important; /* Navy tối cho dark mode */
+  color: #ffffff !important;
+  border-color: #0f2838 !important; /* Viền navy tối hơn */
+}
+
+:root {
+  --selected-header: #e8f1f5; /* Xanh be rất nhạt */
+  --selected-header-hover: #c7d9e2; /* Hover: xanh be đậm hơn */
+  --selected-text: #224d66; /* Text xanh navy đậm dễ nhìn */
+}
+
+/* Nút a-button chỉnh hiện đại */
+.ant-btn {
+  box-shadow: none !important;
+  font-weight: 500;
+  background: #224d66 !important; /* Nút xanh navy */
+  color: #fff !important;
+  border: 1px solid #16394d !important; /* Viền xanh đậm */
+}
+
+/* Hover nút rõ nét hơn */
+.ant-btn:hover {
+  background: #16394d !important; /* Nút hover navy đậm */
+  color: #ffffff !important;
+  border-color: #0f2838 !important; /* Viền hover navy tối */
+}
